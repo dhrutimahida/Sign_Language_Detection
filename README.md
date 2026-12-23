@@ -46,3 +46,6 @@ The project focuses on recognizing common signs such as Hello, Thank You, Yes, N
 
 ## Conclusion
 This project provided practical experience with Python GUI development, OpenCV, and MediaPipe. Further development is required to complete reliable sign language recognition for uploaded images and real-time video.
+## Demo Video
+
+[Watch Sign Language Detection Demo](https://drive.google.com/file/d/1BWi19phajZ8MCYvnWn_TTnWsgyDuaKDs/view?usp=sharing)
